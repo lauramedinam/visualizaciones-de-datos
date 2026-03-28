@@ -1,0 +1,11 @@
+CustomerID,Producto,Cantidad,Precio,Pais,Fecha
+1,cafe,2,3000,colombia,2024-01-10
+2,agua,5,2000,colombia,2024-02-15
+3,pastel,3,5000,mexico,2024-03-20
+4,cafe,1,3000,peru,2024-01-25
+5,agua,4,2000,chile,2024-02-10
+6,pastel,2,5000,colombia,2024-03-05
+7,cafe,3,3000,mexico,2024-01-12
+8,agua,6,2000,peru,2024-02-18
+9,pastel,1,5000,chile,2024-03-22
+10,cafe,4,3000,colombia,2024-01-30
